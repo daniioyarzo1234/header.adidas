@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.encabezado {
+  padding: 12px;
+    background-color: black;
+    text-align: center;
+    color: #FFFFFF;
+}
+.encabezado p{
+margin: 0;
+}
+
+.menu_principal {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-top: 6px;
+    margin-right: 45px;
+   
+
+
+}
+
+.menu_principal a {
+    text-decoration: none;
+    color: black;
+    margin: 0;
+    padding: 0;
+}
+
+.logo {
+    width: 75px;
+
+}
+.logo_class{
+    width: 237px;
+}
+
+.menu_secundario {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 45px;
+    padding-right: 45px;
+   
+}
+.menu_secundario a{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    color:black;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 8px;
+    padding: 0;
+}
+
+.usuario {
+    display: flex;
+    align-items: center;
+   
+}
